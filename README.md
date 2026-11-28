@@ -3,9 +3,9 @@
 Projeto acadêmico A3 da unidade curricular Programação de Soluções Computacionais. O Roleon permite cadastrar usuários, consultar eventos, realizar inscrições e cancelar participações pelo console.
 
 ## Integrantes
-Anielly Roberta Gonçalves, RA: 112611663
-Rayca Almeida Andrade, RA: 112611666
-Gabriel Eduardo Nunes dos Santos, RA: 112611670
+- Anielly Roberta Gonçalves, RA: 112611663
+- Rayca Almeida Andrade, RA: 112611666
+- Gabriel Eduardo Nunes dos Santos, RA: 112611670
 
 ## Objetivo
 
