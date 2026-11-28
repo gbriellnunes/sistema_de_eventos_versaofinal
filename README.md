@@ -1,4 +1,4 @@
-# Roleon — Sistema de Eventos
+# Role-ON — Sistema de Eventos
 
 Projeto acadêmico A3 da unidade curricular Programação de Soluções Computacionais. O Roleon permite cadastrar usuários, consultar eventos, realizar inscrições e cancelar participações pelo console.
 
